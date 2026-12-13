@@ -1,6 +1,6 @@
-# Jackal001 — Portfolio
+# Ahmed Maknoun — Portfolio
 
-Personal portfolio of Jackal001, an STI student focused on web development, Python, and databases.
+Personal portfolio of Ahmed Maknoun, an STI student focused on web development, Python, and databases.
 
 Skills: HTML, CSS, JavaScript, Python, databases, animation, and video editing.
 Languages: Arabic, French, English.
